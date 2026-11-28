@@ -1,0 +1,271 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    text-transform: capitalize;
+    font-family: cursive;
+    box-sizing: border-box;
+    scroll-behavior: smooth;  /* عشان يسكرول برلحة  */
+}
+header{
+    padding: 20px 60px ;
+    display: flex;
+    justify-content: space-between;
+}
+header i{
+    font-size: 40px;
+}
+header div a {
+    margin-right:60px ;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;  
+    color: black;  
+}
+header div a:hover{
+    font-size: 22px;
+    transition: .5s;
+}
+header input{
+    border-radius: 20px;
+    padding-left: 10px;
+}
+
+
+
+
+
+.section1 img {
+    height: 90vh;
+    width: 100%;
+    background-attachment: fixed;
+}
+.section1 div{
+    margin: -350px 0px 0px 200px;
+}
+.section1 div h3{
+   color: white;
+   margin-bottom: 15px;
+   font-size: 30px;
+}
+.section1 div p{
+    color: white;
+    margin-bottom: 15px;
+}
+.section1 div button{
+    background-color: white;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+.section2{
+    margin-top: 500px;
+    height: 80vh;
+}
+.section2 h1{
+margin: -250px 0px 100px 670px;
+font-size: 40px;
+
+}
+.section2 .big{
+    display: flex;
+    justify-content: space-around;
+
+}
+.section2 img{
+    height: 250px;
+    width: 250px;
+}
+.section2 .big div{
+    border: 2px solid black;
+    padding: 5px;
+}
+.section2 .big div:hover{
+    transition: .5s;
+    transform: scale(1.1);
+}
+.section2 .big h3{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.section2 .big p{
+    margin-bottom: 10px;
+    text-align: center;
+}
+.section2 .big button{
+    margin-left: 70px;
+    background-color: black;
+    padding: 10px 20px;
+    border-radius: 20px;   
+}
+.section2 .big button a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+
+
+#women{
+    height: 105vh;
+}
+#women h1{
+    font-size: 30px;
+    margin: 25px 0px 25px 700px;
+}
+#women img{
+    height: 250px;
+    width: 250px;
+}
+#women .row1  {
+    display: flex ;
+    justify-content: space-around;
+}
+#women .row1 div{
+    border: 2px solid black;
+    padding: 5px; ;
+    margin-bottom: 50px;
+}
+#women .row2 {
+    display: flex;
+    justify-content: space-around;
+} 
+#women .row2 div{
+    border: 2px solid black;
+    padding: 5px; ;
+}
+#women h3{
+    text-align: center;
+}
+#women P{
+    text-align: center;
+    margin-bottom: 10px;
+}
+#women .row1 div:hover{
+    transition: .5s;
+    transform: scale(1.1);
+}
+#women .row2 div:hover{
+    transition: .5s;
+    transform: scale(1.1);
+}
+
+
+
+
+
+.section4{
+    height: 105vh;
+}
+.section4 h1{
+    font-size: 30px;
+    margin: 25px 0px 25px 700px;
+}
+.section4 img{
+    height: 250px;
+    width: 250px;
+}
+.section4 .row1  {
+    display: flex ;
+    justify-content: space-around;
+}
+.section4 .row1 div{
+    border: 2px solid black;
+    padding: 5px; ;
+    margin-bottom: 50px;
+}
+.section4 .row2 {
+    display: flex;
+    justify-content: space-around;
+} 
+.section4 .row2 div{
+    border: 2px solid black;
+    padding: 5px; ;
+}
+.section4 h3{
+    text-align: center;
+}
+.section4 P{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.section4 .row1 div:hover{
+    transition: .5s;
+    transform: scale(1.1);
+}
+.section4 .row2 div:hover{
+    transition: .5s;
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+
+.section5{
+    height: 105vh;
+}
+.section5 h1{
+    font-size: 30px;
+    margin: 25px 0px 25px 700px;
+}
+.section5 img{
+    height: 250px;
+    width: 250px;
+}
+.section5 .row1  {
+    display: flex ;
+    justify-content: space-around;
+}
+.section5 .row1 div{
+    border: 2px solid black;
+    padding: 5px; ;
+    margin-bottom: 50px;
+}
+.section5 .row2 {
+    display: flex;
+    justify-content: space-around;
+} 
+.section5 .row2 div{
+    border: 2px solid black;
+    padding: 5px; ;
+}
+.section5 h3{
+    text-align: center;
+}
+.section5 P{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.section5 .row1 div:hover{
+    transition: .5s;
+    transform: scale(1.1);
+}
+.section5 .row2 div:hover{
+    transition: .5s;
+    transform: scale(1.1);
+}
+
+
+
+table{
+    margin-left: 120px;
+}
+table thead tr th{
+    margin-top: 40px;
+    margin: 30px 50px;
+    padding: 10px 20px;
+
+}
+
+table tbody tr td{
+    padding: 20px 50px;
+}
